@@ -1,6 +1,6 @@
 ---
 name: lieflat-charts
-description: 一套模板驱动的数据可视化与报告生成 skill，既能严格从 Lupi、Basics、Glance、Maps 与 Interactive gallery 的真实实现生成 HTML 图表，也能从 12 套中英文整页报告模板生成可发布的 HTML 报告；以 Mono 为保底，能按数据语义自动选择内置彩色预设，也支持用户明确提供的自定义色板。地图仅在用户明确要求时启用，同一交付禁止混用色系。
+description: Creates editorial and presentation HTML/SVG charts in a monochrome style. Route journal figures to journal-figure-specs + python-visualization, and custom interactive D3 work to d3-viz.
 ---
 
 # Lieflat Charts — 图表品味法典
@@ -14,6 +14,10 @@ Lieflat Charts 是一套遵循 Agent Skills 格式的数据可视化与报告生
 **目标用户是非程序员**（写作者、运营、做 PPT 的人）。他们说人话（"帮我把这季度转化画一下，发公众号用"），不说图型名。你的职责是把人话翻译成正确的图，而且好看到能直接发出去。
 
 ---
+
+## Feedback Loop
+
+Read [`FEEDBACK.md`](FEEDBACK.md) before every use and apply relevant observations. Keep entries newest-first, category-tagged, and actionable; compact the log when it reaches 75 entries according to the rules in that file.
 
 ## 零、输出模式与模板优先硬约束
 
@@ -36,6 +40,8 @@ Lieflat Charts 是一套遵循 Agent Skills 格式的数据可视化与报告生
 5. **库外新造是最后手段。** Lupi、Basics、Glance 和交互模板都无法承载时，才能走第六节翻译流程；新图仍必须继承最接近 gallery 模板的视觉语法和代码结构。
 
 ## 一、工作流程（每次请求都走这六步）
+
+**Language default:** Use English for all chart labels, titles, and annotations unless the user asks for Chinese.
 
 1. **判数据形状。** 别问用户要什么图，看他的数据长什么样：几个类目的比较？带时间的序列？占比？带正负？多对一归属？网络？逐条记录的分布？形状是选图的主键。
 2. **先审计主力，再考虑后备。** 按数据形状先扫描主力 L1–L15 与 F1–F13 的候选，至少比较 3 个；不足 3 个就列出全部。比较语义契合、单位诚实、标签容纳、阅读速度、叙事张力和本批次是否重复。主力全部不适配时，才扫描后备 L16–L20 / F14–F17，并写明主力哪几张为什么不行（第零节 3.1）。数据形状命中第零节 3.2 那五种时，直接用对应后备图。
