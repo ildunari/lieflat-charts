@@ -46,25 +46,25 @@
     writing-mode:vertical-rl;
     font-family:var(--fat);font-weight:900;font-size:56px;
     line-height:1.05;letter-spacing:.08em;white-space:nowrap}
-  .spine .t .yr{color:var(--hero);letter-spacing:.02em}
+  .spine .t .yr{color:#bd4324;letter-spacing:.02em}
   .spine .b{position:absolute;bottom:0;left:36px;writing-mode:vertical-rl;
-    font-size:9.5px;font-weight:700;letter-spacing:.3em;color:var(--mut)}
+    font-size:11px;font-weight:700;letter-spacing:.3em;color:rgba(31,30,28,0.63)}
 
   .content{padding-left:44px}
 
   /* ── 顶注（学参考图3 的黑条 source 行）── */
   .topbar{display:flex;justify-content:space-between;background:var(--data);color:var(--bg);
-    font-size:9.5px;font-weight:600;letter-spacing:.1em;
+    font-size:12px;font-weight:600;letter-spacing:.1em;
     padding:7px 14px;margin-bottom:34px}
   .topbar b{color:#F5572F}
 
   /* ── 三面板小倍数（一张图，三个 panel）── */
   .panels{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
   .panel .growth{font-size:20px;font-weight:800;letter-spacing:-.02em}
-  .panel .growth .pct{color:var(--hero)}
-  .panel .growth .dots{color:var(--faint);font-weight:600;font-size:12px}
-  .panel .glabel{font-size:9.5px;font-weight:600;letter-spacing:.08em;
-    color:var(--mut);margin-top:2px}
+  .panel .growth .pct{color:#bd4324}
+  .panel .growth .dots{color:rgba(31,30,28,0.63);font-weight:600;font-size:12px}
+  .panel .glabel{font-size:11px;font-weight:600;letter-spacing:.08em;
+    color:rgba(31,30,28,0.63);margin-top:2px}
   .panel h3{font-family:var(--fat);font-size:19px;font-weight:800;text-align:center;
     margin-top:6px;letter-spacing:.04em}
   .fig svg{width:100%;height:auto;display:block}
@@ -79,8 +79,8 @@
     padding:26px 0 30px}
   .midband .l{font-size:15px;font-weight:800;line-height:1.6}
   .midband .c{font-family:var(--fat);font-size:30px;font-weight:800;line-height:1.3;
-    color:var(--hero);text-align:center}
-  .midband .r .row{display:flex;justify-content:space-between;font-size:11.5px;font-weight:700;
+    color:#bd4324;text-align:center}
+  .midband .r .row{display:flex;justify-content:space-between;font-size:12px;font-weight:700;
     padding:7px 0;border-bottom:1px dotted var(--faint)}
   .midband .r .row:last-child{border-bottom:0}
   .midband .r .row span:last-child{font-weight:800}
@@ -89,12 +89,12 @@
   .bottom{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:34px;padding-top:30px}
   .bottom h3{font-family:var(--fat);font-size:20px;font-weight:800;text-align:center;
     color:var(--txt);margin-bottom:4px;letter-spacing:.04em}
-  .srcline{font-size:8.5px;font-weight:600;letter-spacing:.1em;
-    color:var(--faint);margin-top:8px;text-align:center}
+  .srcline{font-size:12px;font-weight:600;letter-spacing:.1em;
+    color:rgba(31,30,28,0.63);margin-top:8px;text-align:center}
 
   .foot{margin-top:44px;border-top:3px double var(--txt);padding-top:12px;
-    display:flex;justify-content:space-between;font-size:9px;font-weight:600;
-    letter-spacing:.12em;color:var(--mut)}
+    display:flex;justify-content:space-between;font-size:12px;font-weight:600;
+    letter-spacing:.04em;color:rgba(31,30,28,0.63)}
 
   /* ── 动画（mono-tokens MOTION.css 原样）── */
   .pop{transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.2,.7,.3,1.3) both}

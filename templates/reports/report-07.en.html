@@ -47,15 +47,15 @@
   .title h1{font-family:var(--serif);font-size:56px;font-weight:900;line-height:1.05;
     letter-spacing:-.03em;margin-top:6px}
   .title h1 b{color:var(--data)}
-  .title .sub{font-size:9.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;
-    color:var(--mut);margin-top:10px}
-  .introbox{background:var(--data);color:var(--bg);padding:22px 24px;font-size:11px;
+  .title .sub{font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;
+    color:rgba(88,64,46,0.78);margin-top:10px}
+  .introbox{background:var(--data);color:var(--bg);padding:22px 24px;font-size:12px;
     line-height:1.75}
   .introbox b{color:var(--wheat)}
 
   /* ── 星点分隔行（学图6 的装饰行，用字符不用插画）── */
-  .stars{display:flex;justify-content:space-between;margin:26px 0 30px;color:var(--faint);
-    font-size:9px;letter-spacing:.4em;overflow:hidden;white-space:nowrap}
+  .stars{display:flex;justify-content:space-between;margin:26px 0 30px;color:rgba(88,64,46,0.78);
+    font-size:12px;letter-spacing:.4em;overflow:hidden;white-space:nowrap}
 
   /* ── 拼贴网格 ── */
   .collage{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 34px}
@@ -68,25 +68,25 @@
   .m-g{grid-column:1/6;align-self:end}
   .m-h{grid-column:6/13}
 
-  .mod h3{font-size:11.5px;font-weight:900;letter-spacing:.11em;text-transform:uppercase;
+  .mod h2{font-size:12px;font-weight:900;letter-spacing:.11em;text-transform:uppercase;
     margin-bottom:2px}
   .mod .frame{border:1px solid var(--txt);display:inline-block;padding:4px 12px;
-    font-size:9px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;margin-bottom:8px}
+    font-size:11px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;margin-bottom:8px}
   .fig svg{width:100%;height:auto;display:block}
   svg text{font-family:'Inter',sans-serif}
-  .srcline{font-size:8.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
-    color:var(--faint);margin-top:6px}
+  .srcline{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+    color:rgba(88,64,46,0.78);margin-top:6px}
 
   /* ── 深绿卡：反白图表（学图6 蓝卡）── */
   .card{background:var(--data);padding:22px 24px 16px}
-  .card h3{color:var(--bg)}
-  .card .srcline{color:rgba(240,239,235,.45)}
+  .card h2{color:var(--bg)}
+  .card .srcline{color:rgba(240,239,235,0.76)}
 
   /* ── 巨号数字（学图6 的 129 / 218 / 69%）── */
   .bignum .n{font-family:var(--serif);font-size:96px;font-weight:900;line-height:.9;
-    color:var(--hero);letter-spacing:-.02em}
+    color:#a77e12;letter-spacing:-.02em}
   .bignum .n small{font-size:44px}
-  .bignum .cap{font-size:11px;font-weight:700;line-height:1.5;margin-top:10px;max-width:240px}
+  .bignum .cap{font-size:12px;font-weight:700;line-height:1.5;margin-top:10px;max-width:240px}
   .bignum .cap b{color:var(--data)}
 
   /* ── 马赛克 callout（模仿 treemap，面积示意、读数字）── */
@@ -94,19 +94,19 @@
   .mosaic .cell{color:var(--bg);padding:8px 10px;display:flex;flex-direction:column;
     justify-content:space-between}
   .mosaic .cell .v{font-size:19px;font-weight:800}
-  .mosaic .cell .t{font-size:8px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
-    opacity:.85}
+  .mosaic .cell .t{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    opacity:1}
   .mosaic .c1{grid-column:span 3;grid-row:span 2;background:var(--data)}
-  .mosaic .c2{grid-column:span 3;background:var(--data2)}
-  .mosaic .c3{grid-column:span 2;background:var(--faintdata);color:var(--txt)}
-  .mosaic .c4{grid-column:span 1;background:var(--hero)}
-  .mosaic .c5{grid-column:span 2;background:var(--data2)}
-  .mosaic .c6{grid-column:span 2;background:var(--faintdata);color:var(--txt)}
+  .mosaic .c2{grid-column:span 3;background:#5f6b47}
+  .mosaic .c3{grid-column:span 2;background:var(--faintdata);color:#3a2a1c}
+  .mosaic .c4{grid-column:span 1;background:var(--hero);color:#1c1c1a}
+  .mosaic .c5{grid-column:span 2;background:#5f6b47}
+  .mosaic .c6{grid-column:span 2;background:var(--faintdata);color:#3a2a1c}
   .mosaic .c7{grid-column:span 2;background:var(--data)}
 
   .foot{margin-top:52px;border-top:2px solid var(--txt);padding-top:12px;
-    display:flex;justify-content:space-between;font-size:9px;font-weight:600;
-    letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+    display:flex;justify-content:space-between;font-size:11px;font-weight:600;
+    letter-spacing:.12em;text-transform:uppercase;color:rgba(88,64,46,0.78)}
 
   .pop{transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.2,.7,.3,1.3) both}
   @keyframes pop{from{transform:scale(0)}to{transform:none}}
@@ -153,7 +153,7 @@
 
     <!-- 模块B · 深绿卡竖 lollipop：想拿 AI 做的事（学图6 蓝卡 THINGS TO DO）-->
     <div class="mod m-b card">
-      <h3>12 things people most want AI to take over</h3>
+      <h2>12 things people most want AI to take over</h2>
       <div class="fig"><svg id="todo" viewBox="0 0 480 250" preserveAspectRatio="xMidYMid meet"></svg></div>
       <div class="srcline">Lollipop · one stem = one task · height = mentions · wheat = top pick</div>
     </div>

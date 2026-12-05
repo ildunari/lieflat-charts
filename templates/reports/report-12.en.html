@@ -60,18 +60,18 @@
   /* ── 节标题：全大写 + 字距 + 底线（学模板 02） ── */
   .sect{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
     padding-bottom:10px;border-bottom:2px solid var(--txt);margin-bottom:22px}
-  .sect .yr{float:right;font-weight:600;color:var(--mut);letter-spacing:.1em}
+  .sect .yr{float:right;font-weight:600;color:rgba(88,64,46,0.78);letter-spacing:.1em}
 
   /* ── 顶部速览条：四个数,当天一句话就懂（学模板 02 的 .miles） ── */
   .miles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:44px}
   .miles .m{padding:18px 16px 16px;position:relative}
-  .miles .m.hero{background:var(--hero);color:var(--paper)}
+  .miles .m.hero{background:var(--hero);color:#1c1c1a}
   .miles .m.frame{border:1px solid var(--faint)}
   .miles .m.green{background:var(--data);color:var(--paper)}
-  .miles .m .tag{font-size:8.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+  .miles .m .tag{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.9}
   .miles .m .v{font-size:26px;font-weight:800;letter-spacing:-.03em;line-height:1;margin-top:6px}
   .miles .m .v small{font-size:12px;font-weight:700;margin-left:2px;text-transform:uppercase}
-  .miles .m .l{font-size:10px;line-height:1.45;margin-top:7px;opacity:.85}
+  .miles .m .l{font-size:12px;line-height:1.45;margin-top:7px;opacity:.95}
 
   /* ── 2×2 图区（复用模板 02 的 .duo，纵向再叠一份） ── */
   .duo{display:grid;grid-template-columns:1fr 1fr;gap:40px}
@@ -81,24 +81,24 @@
   .gcard{padding:24px 26px 22px;border:1px solid var(--faint)}
   .gcard.dark{background:var(--mat);color:var(--paper);border:none}
   .gcard.dark .sect{border-bottom-color:var(--paper);color:var(--paper)}
-  .gcard.dark .sub{color:var(--dmid)}
+  .gcard.dark .sub{color:rgba(240,239,235,0.66)}
   .gcard.dark .claim{color:var(--paper)}
-  .gcard.dark .srcline{color:var(--dq)}
+  .gcard.dark .srcline{color:rgba(240,239,235,0.66)}
 
-  .sub{font-size:11px;color:var(--mut);margin-bottom:14px;line-height:1.55}
+  .sub{font-size:12px;color:rgba(88,64,46,0.78);margin-bottom:14px;line-height:1.55}
   .claim{font-size:13px;font-weight:700;margin-bottom:10px;line-height:1.45;letter-spacing:-.01em}
   .wrap{position:relative;height:280px}
   .ch{height:280px}
   svg text{font-family:'Inter',sans-serif}
-  .srcline{font-size:9px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;
-    color:var(--faint);margin-top:10px;line-height:1.5}
+  .srcline{font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;
+    color:rgba(88,64,46,0.78);margin-top:10px;line-height:1.5}
 
   /* ── 页脚：数据说明 + CDN 依赖说明 + 落款(三栏,比模板 02 多一栏) ── */
   .foot{margin-top:52px;padding-top:16px;border-top:2px solid var(--txt);
     display:grid;grid-template-columns:1fr 1.55fr .85fr;gap:26px;
-    font-size:9px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--mut)}
+    font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:rgba(88,64,46,0.78)}
   .foot .warn{color:var(--data);font-weight:700;line-height:1.55}
-  .foot .warn small{display:block;font-weight:500;color:var(--mut);margin-top:4px;text-transform:none}
+  .foot .warn small{display:block;font-weight:500;color:rgba(88,64,46,0.78);margin-top:4px;text-transform:none}
   .foot .dep{line-height:1.9}
   .foot .end{text-align:right;line-height:1.55}
 
